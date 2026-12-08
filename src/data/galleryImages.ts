@@ -20,6 +20,12 @@ export const galleryImages = [
     "height": 1280
   },
   {
+    "src": "/img/snickerdoodlecookies.webp",
+    "alt": "Snickerdoodle cookies",
+    "width": 960,
+    "height": 1280
+  },
+  {
     "src": "/img/pumpkin-muffin-menu.webp",
     "alt": "Pumpkin muffin",
     "width": 960,

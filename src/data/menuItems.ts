@@ -27,6 +27,12 @@ export const menuItems: MenuItem[] = [
     price: '8 for $18',
   },
   {
+    name: 'Snickerdoodle Cookies',
+    image: '/img/snickerdoodlecookies.webp',
+    description: 'Soft Snickerdoodle cookie with a sweet crunchy outside rolled in cinnamon sugar.',
+    price: '8 for $18',
+  },
+  {
     name: 'Apple Pie',
     image: '/img/apple-pie-menu-gallery.webp',
     description: 'A comforting apple pie made to share something sweet with loved ones. It is loaded with apples, cinnamon, sugar, and just a touch of lemon all inside a flaky crust.',

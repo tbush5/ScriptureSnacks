@@ -417,6 +417,28 @@
       "width": 960
     }
   ],
+  "/img/snickerdoodlecookies.webp": [
+    {
+      "src": "/img/responsive/snickerdoodlecookies-240.webp",
+      "width": 240
+    },
+    {
+      "src": "/img/responsive/snickerdoodlecookies-360.webp",
+      "width": 360
+    },
+    {
+      "src": "/img/responsive/snickerdoodlecookies-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/img/responsive/snickerdoodlecookies-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/img/snickerdoodlecookies.webp",
+      "width": 960
+    }
+  ],
   "/img/snowman-sugar-cookie.webp": [
     {
       "src": "/img/responsive/snowman-sugar-cookie-240.webp",
