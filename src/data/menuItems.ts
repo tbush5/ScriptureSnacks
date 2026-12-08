@@ -57,9 +57,9 @@ export const menuItems: MenuItem[] = [
     price: 'A bag for $3',
   },
   {
-    name: 'Pretzels',
+    name: 'Soft Pretzels',
     image: '/img/pretzel.webp',
-    description: 'Classic twisted pretzels.',
+    description: 'Classic twisted soft pretzels covered in brown butter and sprinkled with sea salt. Perfect for a snack or a party.',
     price: '6 for $24',
   },
   {
