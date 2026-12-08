@@ -126,5 +126,11 @@ export const galleryImages = [
     "alt": "Granola mix with banana chips",
     "width": 960,
     "height": 1280
+  },
+  {
+    "src": "/img/pretzel.webp",
+    "alt": "Pretzel",
+    "width": 960,
+    "height": 1280
   }
 ];

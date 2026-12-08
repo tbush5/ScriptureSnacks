@@ -1,13 +1,18 @@
 import type { MenuCardProps } from '../components/MenuCard';
 
+type MenuItem =
+  | (Omit<MenuCardProps, 'color'> & { orderOnly?: false })
+  | (Pick<MenuCardProps, 'name' | 'price'> & { orderOnly: true });
+
 // Add or edit menu items here. Set price to a label such as "$5 each" or "$24 per dozen"; leave it empty to hide it.
+// Set orderOnly to true for items that appear only on the order form.
 // Card colors are assigned by the scrolling list, independently of each item.
-export const menuItems: Omit<MenuCardProps, 'color'>[] = [
+export const menuItems: MenuItem[] = [
   {
     name: 'Cinnamon Rolls',
     image: '/img/cinnamon-rolls.webp',
     description: 'Who doesn\'t love a cinnamon roll? These are my sweet as honey cinnamon rolls, and they\'ll keep you rolling back.',
-    price: '8 for $33',
+    price: '8 for $30',
   },
   {
     name: 'Cosmic Collagen Bites',
@@ -19,12 +24,6 @@ export const menuItems: Omit<MenuCardProps, 'color'>[] = [
     name: 'Chocolate Chip Cookies',
     image: '/img/chocolate-chip-cookies.webp',
     description: 'A classic chocolate chip cookie made from a browned butter base, semi-sweet chocolate chunks, and a salty finish.',
-    price: '8 for $18',
-  },
-  {
-    name: 'Apple Fritter Cookies',
-    image: '/img/apple-fritter-cookie.webp',
-    description: 'This is an apple fritter inspired cookie. These are great for apple and cookie lovers. Fresh apples and cinnamon are baked into each, topped with a sugary glaze. ',
     price: '8 for $18',
   },
   {
@@ -56,6 +55,17 @@ export const menuItems: Omit<MenuCardProps, 'color'>[] = [
     image: '/img/granola-banana-chips.webp',
     description: 'This gronala mix has assorted nuts, banana chips, chocolate chips, and toasted coconut. It comes in a a small bag for a quick snack.',
     price: 'A bag for $3',
+  },
+  {
+    name: 'Pretzels',
+    image: '/img/pretzel.webp',
+    description: 'Classic twisted pretzels.',
+    price: '6 for $24',
+  },
+  {
+    name: 'Blueberry Muffins',
+    price: '1 dozen for $18',
+    orderOnly: true,
   },
 ];
 

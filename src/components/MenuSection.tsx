@@ -4,6 +4,7 @@ import { menuItems } from '../data/menuItems';
 import { useMenuCarousel } from '../hooks/useMenuCarousel';
 
 const cardPalette = ['#e4c6eb', '#a2d9ce', '#ffb8bf', '#f7dc6f'];
+const displayedItems = menuItems.filter(item => !item.orderOnly);
 
 function getCardColor(index: number, count: number) {
   const color = cardPalette[index % cardPalette.length];
@@ -16,7 +17,7 @@ function getCardColor(index: number, count: number) {
 }
 
 export default function MenuSection() {
-  const { track, centeredItem, controlsVisible, flippedCards, setCardFlipped, carouselProps, dotsProps, scroll, scrollToItem } = useMenuCarousel(menuItems.length);
+  const { track, centeredItem, controlsVisible, flippedCards, setCardFlipped, carouselProps, dotsProps, scroll, scrollToItem } = useMenuCarousel(displayedItems.length);
 
   return (
     <section id="menu" aria-labelledby="menu-heading" className="scroll-mt-24 overflow-hidden bg-[#f6eee8] px-6 py-12 text-[#49352e] sm:py-16 lg:px-8">
@@ -27,9 +28,9 @@ export default function MenuSection() {
       </div>
       <div className="menu-carousel relative mx-auto max-w-7xl" {...carouselProps}>
         <ul id="menu-cards" ref={track} aria-label="Baked goods, repeating carousel" className="menu-track flex gap-6 overflow-x-auto pb-6 pt-2">
-          {[0, 1, 2].flatMap(copy => menuItems.map((item, index) => {
-            const cardIndex = copy * menuItems.length + index;
-            return <MenuCard key={`${copy}-${item.name}`} {...item} color={getCardColor(index, menuItems.length)} flipped={flippedCards.has(cardIndex)} onFlipChange={flipped => setCardFlipped(cardIndex, flipped)} />;
+          {[0, 1, 2].flatMap(copy => displayedItems.map((item, index) => {
+            const cardIndex = copy * displayedItems.length + index;
+            return <MenuCard key={`${copy}-${item.name}`} {...item} color={getCardColor(index, displayedItems.length)} flipped={flippedCards.has(cardIndex)} onFlipChange={flipped => setCardFlipped(cardIndex, flipped)} />;
           }))}
         </ul>
         <button type="button" aria-label="Scroll menu left" aria-controls="menu-cards" onClick={() => scroll(-1)} className="absolute bottom-6 left-0 top-2 z-10 hidden w-[10%] cursor-pointer items-center justify-center bg-gradient-to-l from-transparent to-[#f6eee8]/95 text-[#82558a] opacity-0 transition-opacity duration-300 hover:opacity-100 focus-visible:opacity-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#82558a] motion-reduce:transition-none md:flex">
@@ -48,7 +49,7 @@ export default function MenuSection() {
         </div>
       </div>
       <ul aria-label="Choose a menu item" className="mt-3 flex items-center justify-center" {...dotsProps}>
-        {menuItems.map((item, index) => (
+        {displayedItems.map((item, index) => (
           <li key={item.name}>
             <button
               type="button"

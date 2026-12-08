@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex">
+    <title>Scripture Snacks order form</title>
+  </head>
+  <body>
+    <form name="order-request" method="POST" data-netlify="true" netlify-honeypot="website" hidden>
+      <input type="hidden" name="form-name" value="order-request">
+      <input type="hidden" name="subject" value="Order Request #%{submissionId}">
+      <input name="website">
+      <input name="name">
+      <input type="email" name="email">
+      <textarea name="items"></textarea>
+      <textarea name="notes"></textarea>
+    </form>
+  </body>
+</html>

@@ -373,6 +373,28 @@
       "width": 960
     }
   ],
+  "/img/pretzel.webp": [
+    {
+      "src": "/img/responsive/pretzel-240.webp",
+      "width": 240
+    },
+    {
+      "src": "/img/responsive/pretzel-360.webp",
+      "width": 360
+    },
+    {
+      "src": "/img/responsive/pretzel-480.webp",
+      "width": 480
+    },
+    {
+      "src": "/img/responsive/pretzel-640.webp",
+      "width": 640
+    },
+    {
+      "src": "/img/pretzel.webp",
+      "width": 960
+    }
+  ],
   "/img/ricottak-cake.webp": [
     {
       "src": "/img/responsive/ricottak-cake-240.webp",
